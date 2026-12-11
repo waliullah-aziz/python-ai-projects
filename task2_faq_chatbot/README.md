@@ -1,12 +1,10 @@
 # Task 2 — Chatbot for FAQs
 
-**CodeAlpha Artificial Intelligence Internship**
-Author: Waliullah Aziz · Student ID: CA/DF1/433163
+Author: Waliullah Aziz
 
 ## What it is
 
-A chatbot that answers frequently asked questions about the CodeAlpha
-internship (duration, tasks, certificate, submission, deadlines, and more).
+A chatbot that answers frequently asked questions about an internship programme (duration, tasks, certificate, submission, deadlines, and more).
 
 It does **not** use hand-written if/else rules. It uses a classic NLP
 technique:
