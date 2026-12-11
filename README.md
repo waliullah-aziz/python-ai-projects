@@ -8,7 +8,7 @@ A command-line translator built on `deep-translator` (Google Translate): transla
 
 ## 2 — Chatbot for FAQs
 `task2_faq_chatbot/faq_chatbot.py`
-An NLP chatbot that answers questions about the CodeAlpha internship. It turns questions and FAQ answers into TF-IDF vectors (scikit-learn) and replies with the best cosine-similarity match — no hard-coded if/else answers.
+An NLP chatbot that answers questions about an internship programme. It turns questions and FAQ answers into TF-IDF vectors (scikit-learn) and replies with the best cosine-similarity match — no hard-coded if/else answers.
 
 ## 3 — Music Generation with AI
 `task3_music_generation/music_generator.py`
@@ -23,4 +23,4 @@ cd task2_faq_chatbot && pip install -r requirements.txt && python faq_chatbot.py
 cd task3_music_generation && pip install -r requirements.txt && python music_generator.py
 ```
 
-Built during the CodeAlpha AI internship (Nov–Dec 2026) — Waliullah Aziz, ID CA/DF1/433163.
+Built Nov–Dec 2026 — Waliullah Aziz.
