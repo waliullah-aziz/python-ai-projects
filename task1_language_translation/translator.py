@@ -1,8 +1,7 @@
 """
 Language Translation Tool
 =========================
-CodeAlpha Artificial Intelligence Internship - Task 1
-Author: Waliullah Aziz (Student ID: CA/DF1/433163)
+Author: Waliullah Aziz
 
 What this program does
 ----------------------
