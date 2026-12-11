@@ -1,8 +1,7 @@
 """
 Music Generation with AI (LSTM Neural Network)
 ==============================================
-CodeAlpha Artificial Intelligence Internship - Task 3
-Author: Waliullah Aziz (Student ID: CA/DF1/433163)
+Author: Waliullah Aziz
 
 What this program does
 ----------------------

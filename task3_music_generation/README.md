@@ -1,7 +1,6 @@
 # Task 3 — Music Generation with AI
 
-**CodeAlpha Artificial Intelligence Internship**
-Author: Waliullah Aziz · Student ID: CA/DF1/433163
+Author: Waliullah Aziz
 
 ## What it is
 

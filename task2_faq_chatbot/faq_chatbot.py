@@ -68,7 +68,7 @@ FAQ_DATA = [
     {
         "questions": [
             "How long is the internship?",
-            "What is the duration of the the programme internship?",
+            "What is the duration of the internship?",
             "How many months does the internship last?",
             "When does the internship start and end?",
         ],
@@ -155,7 +155,7 @@ FAQ_DATA = [
             "Can I do the internship from home?",
         ],
         "answer": (
-            "The the programme internship is fully online / remote. You work "
+            "The internship is fully online / remote. You work "
             "from home, build the tasks on your own computer, and submit "
             "them online."
         ),
@@ -194,7 +194,7 @@ FAQ_DATA = [
             "Good morning",
         ],
         "answer": (
-            "Hello! I am the the programme FAQ assistant. Ask me about the "
+            "Hello! I am the FAQ assistant. Ask me about the "
             "internship duration, tasks, certificate, submission process "
             "or deadlines."
         ),
@@ -284,7 +284,7 @@ def run_demo(bot: FaqChatbot) -> None:
 
 def run_chat(bot: FaqChatbot) -> None:
     print("=" * 64)
-    print("the programme FAQ Chatbot")
+    print("FAQ Chatbot")
     print("Ask me about the internship. Type 'quit' to exit.")
     print("=" * 64)
     while True:
@@ -303,7 +303,7 @@ def run_chat(bot: FaqChatbot) -> None:
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="the programme FAQ chatbot (TF-IDF).")
+    parser = argparse.ArgumentParser(description="FAQ chatbot (TF-IDF).")
     parser.add_argument(
         "--demo", action="store_true", help="Run scripted demo questions and exit."
     )

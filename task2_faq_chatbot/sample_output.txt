@@ -21,7 +21,7 @@ You: What is the last date to submit?
 Bot (match score 0.94): Tasks must be submitted before the internship batch ends. For the current batch the deadline is 10 December 2026.
 
 You: Is the internship remote?
-Bot (match score 1.00): The the programme internship is fully online / remote. You work from home, build the tasks on your own computer, and submit them online.
+Bot (match score 1.00): The internship is fully online / remote. You work from home, build the tasks on your own computer, and submit them online.
 
 You: What is the weather like today?
 Bot (match score 0.00): Sorry, I do not have an answer for that yet. I can answer questions about: internship duration, the tasks, how many tasks to complete, the certificate, how to submit, deadlines, and whether it is online.
