@@ -1,8 +1,7 @@
 """
 Chatbot for FAQs (TF-IDF + Cosine Similarity)
 =============================================
-CodeAlpha Artificial Intelligence Internship - Task 2
-Author: Waliullah Aziz (Student ID: CA/DF1/433163)
+Author: Waliullah Aziz
 
 What this program does
 ----------------------
@@ -61,7 +60,7 @@ def tokenize(text: str):
 
 
 # ---------------------------------------------------------------------------
-# Step 2: the knowledge base - FAQs about the CodeAlpha internship
+# Step 2: the knowledge base - FAQs about an internship programme
 # ---------------------------------------------------------------------------
 # Each entry has several example phrasings of the same question (more
 # phrasings = better matching) and one answer.
@@ -69,12 +68,12 @@ FAQ_DATA = [
     {
         "questions": [
             "How long is the internship?",
-            "What is the duration of the CodeAlpha internship?",
+            "What is the duration of the the programme internship?",
             "How many months does the internship last?",
             "When does the internship start and end?",
         ],
         "answer": (
-            "The CodeAlpha internship runs for about one month. For example, "
+            "The internship runs for about one month. For example, "
             "my Python Programming batch ran from 10 November 2026 to "
             "10 December 2026."
         ),
@@ -116,9 +115,9 @@ FAQ_DATA = [
         ],
         "answer": (
             "Yes. Interns who complete the required tasks and submit them "
-            "properly receive an internship certificate from CodeAlpha. "
+            "properly receive an internship certificate. "
             "Certificates are issued after the internship batch ends - for "
-            "my Python batch, CodeAlpha confirmed the certificate would be "
+            "my Python batch, the programme confirmed the certificate would be "
             "issued after the batch end date (10 December 2026)."
         ),
     },
@@ -133,7 +132,7 @@ FAQ_DATA = [
             "The usual process is: (1) put your code in a GitHub repository, "
             "(2) keep the code and a README for each task, and (3) submit "
             "the repository / folder link through the submission route given "
-            "by CodeAlpha (submission form or the link they ask you to "
+            "by the programme (submission form or the link they ask you to "
             "share). Always check the instructions in your offer email."
         ),
     },
@@ -156,7 +155,7 @@ FAQ_DATA = [
             "Can I do the internship from home?",
         ],
         "answer": (
-            "The CodeAlpha internship is fully online / remote. You work "
+            "The the programme internship is fully online / remote. You work "
             "from home, build the tasks on your own computer, and submit "
             "them online."
         ),
@@ -195,7 +194,7 @@ FAQ_DATA = [
             "Good morning",
         ],
         "answer": (
-            "Hello! I am the CodeAlpha FAQ assistant. Ask me about the "
+            "Hello! I am the the programme FAQ assistant. Ask me about the "
             "internship duration, tasks, certificate, submission process "
             "or deadlines."
         ),
@@ -285,7 +284,7 @@ def run_demo(bot: FaqChatbot) -> None:
 
 def run_chat(bot: FaqChatbot) -> None:
     print("=" * 64)
-    print("CodeAlpha FAQ Chatbot")
+    print("the programme FAQ Chatbot")
     print("Ask me about the internship. Type 'quit' to exit.")
     print("=" * 64)
     while True:
@@ -304,7 +303,7 @@ def run_chat(bot: FaqChatbot) -> None:
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="CodeAlpha FAQ chatbot (TF-IDF).")
+    parser = argparse.ArgumentParser(description="the programme FAQ chatbot (TF-IDF).")
     parser.add_argument(
         "--demo", action="store_true", help="Run scripted demo questions and exit."
     )
